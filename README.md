@@ -30,7 +30,7 @@ Hello! I'm **Ahmad Mousavi**, a Computer Engineering student at **Iran Universit
 I enjoy designing and developing modern, scalable, and user-friendly web applications. My primary focus is Frontend Development, while I'm continuously expanding my knowledge of Backend technologies to become a Full-Stack Developer.
 
 - 🎓 Computer Engineering Student at IUST
-- 💻 2+ years of experience with React.js and Next.js
+- 💻 4+ years of experience with React.js and Next.js
 - 🚀 Focused on building modern web applications
 - 🌱 Currently exploring Python, FastAPI, and PostgreSQL
 - 🧠 Interested in Software Architecture and Full-Stack Development
